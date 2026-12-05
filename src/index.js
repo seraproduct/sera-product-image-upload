@@ -2,8 +2,11 @@ export default {
   async fetch(request, env) {
     // CORS Configuration - Production ready
     const corsHeaders = {
-      "Access-Control-Allow-Origin": "https://seraproduct.com, https://www.seraproduct.com", // For dev, you can use "*" temporarily
-      "Access-Control-Allow-Methods": "POST, OPTIONS",
+      const allowedOrigins = [
+      "https://seraproduct.com",
+      "https://www.seraproduct.com",
+    ]; 
+    "Access-Control-Allow-Methods": "POST, OPTIONS",
       "Access-Control-Allow-Headers": "Content-Type",
     };
 
